@@ -69,7 +69,7 @@
 
 | 번역자 | 문의 및 오류 제보 |
 | :---: | :---: |
-| 밤빵밤 | RPG 갤러리 |
+| 밤빵밤 | RPG 갤러리 · [GitHub 오류 제보](https://github.com/qkaQKdqka/SWTOR-Korean-Patch/issues/new/choose) |
 
 본 패치는 **STAR WARS™: The Old Republic™의 비공식 한국어 AI 번역 패치**로, 상업적 목적 없이 제작·배포하는 팬 프로젝트입니다.
 
@@ -80,7 +80,13 @@
 - 같은 대상을 가리키는 용어나 표현이 통일되지 않은 부분
 - 번역되지 않고 영어로 남아 있는 문구
 
-문제를 발견하시면 **RPG 갤러리**에 제보해 주세요. 사정상 바로 수정하기는 어렵지만, 제보해 주신 내용은 검토 후 주기적인 업데이트에 반영할 예정입니다. 단, 게임의 업데이트로 패치가 깨지거나 오류가 생겼을 경우엔 최대한 빠르게 대응해보겠습니다.
+문제를 발견하시면 **RPG 갤러리**에 글을 남기거나 아래 GitHub 양식으로 제보해 주세요.
+
+**[번역 오류 제보](https://github.com/qkaQKdqka/SWTOR-Korean-Patch/issues/new?template=translation.yml)**　·　**[설치·실행 오류 제보](https://github.com/qkaQKdqka/SWTOR-Korean-Patch/issues/new?template=install.yml)**　·　[기존 제보 보기](https://github.com/qkaQKdqka/SWTOR-Korean-Patch/issues)
+
+GitHub에 제보하려면 로그인이 필요하며, 작성한 내용과 첨부 파일은 공개됩니다.
+
+사정상 바로 수정하기는 어렵지만, 제보해 주신 내용은 검토 후 주기적인 업데이트에 반영할 예정입니다. 단, 게임의 업데이트로 패치가 깨지거나 오류가 생겼을 경우엔 최대한 빠르게 대응해보겠습니다.
 
 ### 왜 존댓말과 반말이 섞이나요?
 

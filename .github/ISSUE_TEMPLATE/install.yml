@@ -1,0 +1,48 @@
+name: "설치·실행 오류 제보"
+description: "패치 설치, 게임 실행, 한글 표시, 폰트 변경, 복원 문제를 알려 주세요."
+title: "[설치·실행] "
+body:
+  - type: "markdown"
+    attributes:
+      value: "**이 제보는 누구나 볼 수 있습니다.** 스크린샷이나 오류 메시지에서 계정명, 이메일 주소, PC 사용자 이름 등 개인정보를 가려 주세요."
+  - type: "input"
+    id: "version"
+    attributes:
+      label: "패치 버전"
+      description: "내려받은 ZIP 파일 이름에서 확인할 수 있습니다. 알 수 없으면 ‘모름’이라고 적어 주세요."
+      placeholder: "예시) v0.1 Beta R1"
+    validations:
+      required: true
+  - type: "dropdown"
+    id: "install-mode"
+    attributes:
+      label: "설치 방식"
+      options:
+        - "기본 설치 (INSTALL.bat)"
+        - "기존 외부 폰트와 UI 유지 (INSTALL_KEEP_FONT.bat)"
+        - "설치 전이거나 잘 모르겠음"
+    validations:
+      required: true
+  - type: "textarea"
+    id: "symptom"
+    attributes:
+      label: "언제 어떤 문제가 생겼나요?"
+      description: "실행한 파일이나 문제가 발생한 단계도 기억나는 범위에서 적어 주세요."
+      placeholder: "예시) 게임 업데이트 후 패치를 다시 설치했는데 캐릭터 선택 화면에서 한글이 네모로 보입니다."
+    validations:
+      required: true
+  - type: "textarea"
+    id: "message"
+    attributes:
+      label: "오류 메시지 (선택)"
+      placeholder: "화면에 나온 오류 문구가 있다면 그대로 붙여 넣어 주세요."
+    validations:
+      required: false
+  - type: "upload"
+    id: "screenshot"
+    attributes:
+      label: "스크린샷 (선택)"
+      description: "관련 화면이 있다면 여기에 끌어다 놓거나 파일을 선택하세요."
+    validations:
+      required: false
+      accept: ".png,.jpg,.jpeg,.webp,.gif"

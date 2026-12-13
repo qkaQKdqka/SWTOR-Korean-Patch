@@ -1,0 +1,51 @@
+name: "번역 오류 제보"
+description: "오역, 어색한 말투, 오탈자, 용어 불일치, 미번역을 알려 주세요."
+title: "[번역] "
+body:
+  - type: "markdown"
+    attributes:
+      value: "**이 제보는 누구나 볼 수 있습니다.** 스크린샷이나 오류 메시지에서 계정명, 이메일 주소, PC 사용자 이름 등 개인정보를 가려 주세요."
+  - type: "textarea"
+    id: "text"
+    attributes:
+      label: "게임에 표시된 문구"
+      description: "정확한 문구가 기억나지 않으면 일부만 적어 주세요. 아래에 스크린샷을 첨부했다면 ‘사진 참고’라고 적어도 됩니다."
+      placeholder: "문제가 된 대사나 문구를 적어 주세요."
+    validations:
+      required: true
+  - type: "textarea"
+    id: "problem"
+    attributes:
+      label: "어떤 점이 이상한가요?"
+      placeholder: "예시) 같은 인물에게 계속 존댓말을 하다가 이 대사만 반말로 바뀝니다."
+    validations:
+      required: true
+  - type: "input"
+    id: "scene"
+    attributes:
+      label: "행성 · 퀘스트 · 화면 (선택)"
+      placeholder: "행성이나 퀘스트 이름, 메뉴 위치 등 아는 내용만 적어 주세요."
+    validations:
+      required: false
+  - type: "input"
+    id: "speaker"
+    attributes:
+      label: "NPC 또는 화자 (선택)"
+      placeholder: "예시) 트레멜 감독관, 시스 전사 플레이어"
+    validations:
+      required: false
+  - type: "textarea"
+    id: "suggestion"
+    attributes:
+      label: "수정 제안 (선택)"
+      placeholder: "더 자연스러운 표현이 있다면 적어 주세요."
+    validations:
+      required: false
+  - type: "upload"
+    id: "screenshot"
+    attributes:
+      label: "스크린샷 (선택)"
+      description: "관련 화면이 있다면 여기에 끌어다 놓거나 파일을 선택하세요."
+    validations:
+      required: false
+      accept: ".png,.jpg,.jpeg,.webp,.gif"
