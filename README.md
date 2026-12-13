@@ -58,9 +58,9 @@ STAR WARS, STAR WARS: The Old Republic 및 게임 내 명칭·이미지·그래�
 | `FONT_LICENSE.txt` | 폰트 출처 및 라이선스 |
 | `DATA/` | |
 
-## 업데이트 내역
+## 패치버전 및 업데이트
 
-
+**패치버전 : v0.1 Beta R1**
 
 ## Special Thanks
 
