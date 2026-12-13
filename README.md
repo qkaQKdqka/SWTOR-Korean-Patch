@@ -1,7 +1,7 @@
 <h1 align="center">스타워즈 : 구공화국 온라인 한국어 Ai 패치</h1>
 
 <p align="center">
-  <strong>STAR WARS™: The Old Republic™</strong><br>
+  <strong>STAR WARS™: The Old Republic™</strong><br />
   AI 번역과 검수를 거쳐 만든 비공식 한국어 패치입니다.
 </p>
 
