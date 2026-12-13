@@ -1,6 +1,8 @@
 # SWTOR-Korean-Patch
 스타워즈: 구공화국 비공식 한국어 AI 번역 패치 | STAR WARS: The Old Republic Korean Localization Project
 
+**[한국어 패치 다운로드 · v0.1 Beta R1 (ZIP, 46.14 MiB)](https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/download/v0.1-beta-r1/SWTOR_Korean_Patch_v0.1_Beta_R1.zip)**　[릴리스 안내](https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/tag/v0.1-beta-r1)
+
 ## 제작자 정보 & 문의
 
 **번역자:** 밤빵밤  
