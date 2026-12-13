@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>STAR WARS™: The Old Republic™</strong><br>
-  AI 번역과 검수를 거쳐 만든 비공식 패치입니다.
+  AI 번역과 검수를 거쳐 만든 비공식 한국어 패치입니다.
 </p>
 
 <p align="center">
