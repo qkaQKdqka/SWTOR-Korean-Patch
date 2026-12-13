@@ -54,7 +54,7 @@ STAR WARS, STAR WARS: The Old Republic 및 게임 내 명칭·이미지·그래�
 | `글꼴_미리보기.png` | 글꼴 비교 |
 | `사용법.txt` | 자세한 사용법과 문제 해결 안내 |
 | `FONT_LICENSE.txt` | 글꼴 출처 및 라이선스 |
-| `DATA/` | 설치에 필요한 파일이므로 폴더째 보관 |
+| `DATA/` | |
 
 ## 업데이트 내역
 
