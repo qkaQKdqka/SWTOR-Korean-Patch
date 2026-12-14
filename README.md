@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/download/v0.1-beta-r1/SWTOR_Korean_Patch_v0.1_Beta_R1.zip">한국어 패치 다운로드 · v0.1 Beta R1</a></strong> (ZIP, 46.14 MiB)
+  <strong><a href="https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/download/v0.2-beta/SWTOR_Korean_Patch_v0.2_Beta.zip">한국어 패치 다운로드 · v0.2 Beta</a></strong> (ZIP, 48.07 MiB)
 </p>
 
 <p align="center">
@@ -19,13 +19,15 @@
 
 ## 설치 방법
 
+> **이전 버전에서 한글이 □로 보였다면** 게임과 런처를 종료하고 새 ZIP의 압축을 푼 뒤 `INSTALL.bat`을 실행하세요. 별도 폰트를 설치하거나 기존 백업을 삭제할 필요는 없습니다.
+
 1. 원하는 위치에 ZIP 파일의 압축을 모두 풀어 주세요. **이전 패치 폴더에 덮어쓰지 마세요.**
 2. 압축을 푼 폴더에서 아래 두 파일 중 **하나만** 실행하세요.
 
    | 원하는 설치 방식 | 실행할 파일 |
    | --- | --- |
-   | 기본 설치 | `INSTALL.bat` |
-   | 기존 외부 폰트와 UI를 유지하고 번역만 설치 | `INSTALL_KEEP_FONT.bat` |
+   | 기본 설치 및 폰트 오류 수정 | `INSTALL.bat` |
+   | 직접 설치한 한글 폰트와 UI를 유지하고 번역만 설치 | `INSTALL_KEEP_FONT.bat` |
 
 3. 경로를 직접 입력하라는 메시지가 나오면 **게임 설치 폴더**를 지정하세요. `Assets`와 `swtor` 두 폴더가 나란히 보이는 곳입니다.
 4. **적용 완료** 또는 **번역 설치 완료**가 표시되면 게임을 실행하세요.
@@ -35,7 +37,7 @@
 > - ZIP 파일의 압축을 푼 패치 폴더
 > - 게임 설치 폴더 안의 `_SWTOR_KO_01_BETA_R1_PREVIOUS` 백업 폴더
 
-설치 중 문제가 생기면 패치 폴더의 `사용법.txt`를 확인해 주세요.
+설치나 복원에 문제가 생기면 `사용법.txt`를 확인해 주세요. `CHECK.bat`을 실행하면 게임 파일을 변경하지 않고 패치 폴더에 진단 결과를 TXT 파일로 저장합니다.
 
 ## 폰트 변경
 
@@ -55,9 +57,10 @@
 | 파일 또는 폴더 | 용도 |
 | --- | --- |
 | `INSTALL.bat` | 한국어 패치 기본 설치 |
-| `INSTALL_KEEP_FONT.bat` | 기존 외부 폰트와 UI를 유지하고 번역만 설치 |
+| `INSTALL_KEEP_FONT.bat` | 직접 설치한 한글 폰트와 UI를 유지하고 번역만 설치 |
 | `CHANGE_FONT.bat` | 폰트 변경 |
 | `RESTORE.bat` | 설치 전 상태로 복원 |
+| `CHECK.bat` | 설치 상태와 백업 파일 확인 |
 | `폰트_미리보기.png` | 폰트 6종 비교 |
 | `사용법.txt` | 자세한 사용법과 문제 해결 안내 |
 | `FONT_LICENSE.txt` | 폰트 출처 및 라이선스 |
@@ -98,7 +101,9 @@ SWTOR에서는 여러 NPC의 대사나 플레이어의 대화 선택지가 **하
 
 ## 패치버전 및 업데이트
 
-**패치버전 : v0.1 Beta R1**　·　[릴리스 안내](https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/tag/v0.1-beta-r1)
+**v0.2 Beta**　·　[릴리스 안내](https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/tag/v0.2-beta)
+
+- v0.2 폰트 오류 수정
 
 ## 이용 시 주의사항
 
