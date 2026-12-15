@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/download/v0.2-beta/SWTOR_Korean_Patch_v0.2_Beta.zip">한국어 패치 다운로드 · v0.2 Beta</a></strong> (ZIP, 48.07 MiB)
+  <strong><a href="https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/download/v0.3-beta/SWTOR_Korean_Patch_v0.3_Beta.zip">한국어 패치 다운로드 · v0.3 Beta</a></strong> (ZIP, 48.14 MiB)
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@
 > [!IMPORTANT]
 > **패치를 되돌릴 때 필요하니 아래 두 폴더는 삭제하지 마세요.**
 > - ZIP 파일의 압축을 푼 패치 폴더
-> - 게임 설치 폴더 안의 `_SWTOR_KO_01_BETA_R1_PREVIOUS` 백업 폴더
+> - 게임 설치 폴더 안의 `_SWTOR_KO_03_BETA_PREVIOUS` 백업 폴더 (이전 버전의 백업도 함께 보관해 주세요.)
 
 설치나 복원에 문제가 생기면 `사용법.txt`를 확인해 주세요. `CHECK.bat`을 실행하면 게임 파일을 변경하지 않고 패치 폴더에 진단 결과를 TXT 파일로 저장합니다.
 
@@ -99,9 +99,14 @@ SWTOR에서는 여러 NPC의 대사나 플레이어의 대화 선택지가 **하
 
 ## 패치버전 및 업데이트
 
-**v0.2 Beta**　·　[릴리스 안내](https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/tag/v0.2-beta)
+**12.15 · v0.3 Beta**　·　[릴리스 안내](https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/tag/v0.3-beta)
 
-- v0.2 폰트 오류 수정
+- 아이템, 퀘스트, 기술, 업적, 코덱스 등 게임 내 문구 **51,053개**의 번역을 다듬었습니다.
+- 수정한 문구의 전체 분량은 **3,520,195자**입니다. (공백 포함, 줄바꿈·탭 제외)
+
+**12.14 · v0.2 Beta**　·　[릴리스 안내](https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/tag/v0.2-beta)
+
+- Steam에서 게임을 처음 설치한 후 한글이 □로 표시되던 폰트 오류를 수정했습니다.
 
 ## 이용 시 주의사항
 
