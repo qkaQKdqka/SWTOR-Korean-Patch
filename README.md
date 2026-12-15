@@ -102,7 +102,6 @@ SWTOR에서는 여러 NPC의 대사나 플레이어의 대화 선택지가 **하
 **12.15 · v0.3 Beta**　·　[릴리스 안내](https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/tag/v0.3-beta)
 
 - 아이템, 퀘스트, 기술, 업적, 코덱스 등 게임 내 문구 **51,053개**의 번역을 다듬었습니다.
-- 수정한 문구의 전체 분량은 **3,520,195자**입니다. (공백 포함, 줄바꿈·탭 제외)
 
 **12.14 · v0.2 Beta**　·　[릴리스 안내](https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/tag/v0.2-beta)
 
