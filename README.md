@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/download/v0.3-beta/SWTOR_Korean_Patch_v0.3_Beta.zip">한국어 패치 다운로드 · v0.3 Beta</a></strong> (ZIP, 48.14 MiB)
+  <strong><a href="https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/download/v0.4-beta/SWTOR_Korean_Patch_v0.4_Beta.zip">한국어 패치 다운로드 · v0.4 Beta</a></strong> (ZIP, 48.15 MiB)
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@
 > [!IMPORTANT]
 > **패치를 되돌릴 때 필요하니 아래 두 폴더는 삭제하지 마세요.**
 > - ZIP 파일의 압축을 푼 패치 폴더
-> - 게임 설치 폴더 안의 `_SWTOR_KO_03_BETA_PREVIOUS` 백업 폴더 (이전 버전의 백업도 함께 보관해 주세요.)
+> - 게임 설치 폴더 안의 `_SWTOR_KO_04_BETA_PREVIOUS` 백업 폴더 (이전 버전의 백업도 함께 보관해 주세요.)
 
 설치나 복원에 문제가 생기면 `사용법.txt`를 확인해 주세요. `CHECK.bat`을 실행하면 게임 파일을 변경하지 않고 패치 폴더에 진단 결과를 TXT 파일로 저장합니다.
 
@@ -98,6 +98,10 @@ SWTOR에서는 여러 NPC의 대사나 플레이어의 대화 선택지가 **하
 이런 경우에는 가능한 범위에서 프랑스어·독일어처럼 상대에 따라 말투를 구분하는 언어의 현지화 사례를 참고했습니다. 여러 장면에 두루 어울리는 **중립적인 표현**을 우선 사용했지만, 일부 장면에서는 여전히 인물 간의 관계나 상황에 맞지 않는 존댓말이나 반말이 나올 수 있습니다.
 
 ## 패치버전 및 업데이트
+
+**12.15 · v0.4 Beta**　·　[릴리스 안내](https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/tag/v0.4-beta)
+
+- 아이템 명칭 소폭 수정
 
 **12.15 · v0.3 Beta**　·　[릴리스 안내](https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/tag/v0.3-beta)
 
