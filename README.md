@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/download/v0.4-beta/SWTOR_Korean_Patch_v0.4_Beta.zip">한국어 패치 다운로드 · v0.4 Beta</a></strong> (ZIP, 48.15 MiB)
+  <strong><a href="https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/download/v0.6-beta/SWTOR_Korean_Patch_v0.6_Beta.zip">한국어 패치 다운로드 · v0.6 Beta</a></strong> (ZIP, 46.53 MiB)
 </p>
 
 <p align="center">
@@ -18,6 +18,8 @@
 </p>
 
 ## 설치 방법
+
+게임을 8.0으로 업데이트한 뒤 설치해 주세요.
 
 1. 원하는 위치에 ZIP 파일의 압축을 모두 풀어 주세요. **이전 패치 폴더에 덮어쓰지 마세요.**
 2. 압축을 푼 폴더에서 아래 두 파일 중 **하나만** 실행하세요.
@@ -33,7 +35,7 @@
 > [!IMPORTANT]
 > **설치 전 상태는 자동으로 백업됩니다.** 복원을 위해 다음 두 폴더를 보관해 주세요.
 > - 현재 버전의 ZIP 파일을 풀어 둔 패치 폴더
-> - 게임 설치 폴더에 자동으로 생성된 백업 폴더 (v0.4 Beta의 경우 `_SWTOR_KO_04_BETA_PREVIOUS`)
+> - 게임 설치 폴더에 자동으로 생성된 백업 폴더 (v0.6 Beta의 경우 `_SWTOR_KO_06_BETA_FIX1_27318942_PREVIOUS`)
 
 설치나 복원에 문제가 생기면 `사용법.txt`를 확인해 주세요. `CHECK.bat`을 실행하면 게임 파일을 변경하지 않고 패치 폴더에 진단 결과를 TXT 파일로 저장합니다.
 
@@ -51,7 +53,7 @@
 
 게임과 런처를 모두 종료한 뒤 **현재 패치 폴더**에서 `RESTORE.bat`을 실행하세요. 이전 버전의 ZIP 파일이나 패치 폴더는 필요하지 않습니다.
 
-- v0.3 Beta에서 v0.4 Beta로 업데이트했다면 v0.3 Beta로 돌아갑니다.
+- 같은 게임 빌드에서 한국어 패치만 업데이트했다면 직전 패치 버전으로 돌아갑니다.
 - 영어 원본에 한국어 패치를 처음 설치했다면 영어 원본으로 돌아갑니다.
 
 ### Steam에서 한국어 패치 제거하기
@@ -114,6 +116,10 @@ SWTOR에서는 여러 NPC의 대사나 플레이어의 대화 선택지가 **하
 이런 경우에는 가능한 범위에서 프랑스어·독일어처럼 상대에 따라 말투를 구분하는 언어의 현지화 사례를 참고했습니다. 여러 장면에 두루 어울리는 **중립적인 표현**을 우선 사용했지만, 일부 장면에서는 여전히 인물 간의 관계나 상황에 맞지 않는 존댓말이나 반말이 나올 수 있습니다.
 
 ## 패치버전 및 업데이트
+
+**12.16 · v0.6 Beta**　·　[릴리스 안내](https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/tag/v0.6-beta)
+
+- 8.0 확장팩 대응패치 및 추가된 UI 번역
 
 **12.15 · v0.4 Beta**　·　[릴리스 안내](https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/tag/v0.4-beta)
 
