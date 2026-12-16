@@ -121,13 +121,17 @@ SWTOR에서는 여러 NPC의 대사나 플레이어의 대화 선택지가 **하
 
 - 8.0 확장팩 대응패치 및 추가된 UI 번역
 
+**12.16 · v0.5 Beta**
+
+- 스킬 명칭 소폭 수정
+
 **12.15 · v0.4 Beta**　·　[릴리스 안내](https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/tag/v0.4-beta)
 
 - 아이템 명칭 소폭 수정
 
 **12.15 · v0.3 Beta**　·　[릴리스 안내](https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/tag/v0.3-beta)
 
-- 아이템, 퀘스트, 기술, 업적, 코덱스 등 게임 내 문구 **51,053개**의 번역을 다듬었습니다.
+- 누락되었던 아이템, 퀘스트, 기술, 업적, 코덱스 등 게임 내 문구 **51,053개**의 번역을 다듬었습니다.
 
 **12.14 · v0.2 Beta**　·　[릴리스 안내](https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/tag/v0.2-beta)
 
