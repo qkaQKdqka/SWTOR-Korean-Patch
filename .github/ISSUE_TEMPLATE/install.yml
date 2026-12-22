@@ -10,7 +10,7 @@ body:
     attributes:
       label: "패치 버전"
       description: "내려받은 ZIP 파일 이름에서 확인할 수 있습니다. 알 수 없으면 ‘모름’이라고 적어 주세요."
-      placeholder: "예시) v0.7a Beta"
+      placeholder: "예시) v0.7b Beta"
     validations:
       required: true
   - type: "dropdown"
