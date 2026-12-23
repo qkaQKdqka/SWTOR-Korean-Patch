@@ -10,7 +10,7 @@ body:
     attributes:
       label: "패치 버전"
       description: "내려받은 ZIP 파일 이름에서 확인할 수 있습니다. 알 수 없으면 ‘모름’이라고 적어 주세요."
-      placeholder: "예시) v0.7c Beta"
+      placeholder: "예시) v1.0"
     validations:
       required: true
   - type: "dropdown"
@@ -20,6 +20,7 @@ body:
       options:
         - "기본 설치 (INSTALL.bat)"
         - "기존 외부 폰트와 UI 유지 (INSTALL_KEEP_FONT.bat)"
+        - "업데이트 호환 설치 (UPDATE_INSTALL.bat)"
         - "설치 전이거나 잘 모르겠음"
     validations:
       required: true
