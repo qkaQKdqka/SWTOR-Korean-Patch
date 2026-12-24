@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/download/v1.0/SWTOR_Korean_Patch_v1.0.zip">한국어 패치 다운로드 · v1.0</a></strong> (ZIP, 92.64 MiB)
+  <strong><a href="https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/download/v1.0/SWTOR_Korean_Patch_v1.0.zip">한국어 패치 다운로드 · v1.0</a></strong> (ZIP, 92.67 MiB)
 </p>
 
 <p align="center">
