@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/download/v1.0/SWTOR_Korean_Patch_v1.0.zip">한국어 패치 다운로드 · v1.0</a></strong> (ZIP, 92.67 MiB)
+  <strong><a href="https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/download/v1.0/SWTOR_Korean_Patch_v1.0.zip">한국어 패치 다운로드 · v1.0</a></strong> (ZIP, 96.54 MiB)
 </p>
 
 <p align="center">
@@ -44,7 +44,7 @@
 
 ## 폰트 변경
 
-1. `폰트_미리보기.png`에서 6가지 폰트를 확인하세요.
+1. `폰트_미리보기.png`에서 7가지 폰트를 확인하세요.
 2. 게임과 런처를 종료하고 기본 설치는 `CHANGE_FONT.bat`, 업데이트 호환 설치는 `UPDATE_FONT.bat`을 실행하세요.
 3. 원하는 번호를 입력하세요. 기본 폰트는 **1번**입니다.
 
@@ -90,7 +90,7 @@ Steam에서 현재 제공하는 영어 원본으로 돌아갑니다. 게임 설�
 | `UPDATE_INSTALL.bat` | 업데이트 호환 설치 (시험용) |
 | `UPDATE_FONT.bat` | 호환 설치 후 폰트 변경 |
 | `UPDATE_RESTORE.bat` | 호환 설치 직전으로 복원 |
-| `폰트_미리보기.png` | 폰트 6종 비교 |
+| `폰트_미리보기.png` | 폰트 7종 비교 |
 | `사용법.txt` | 자세한 사용법과 문제 해결 안내 |
 | `FONT_LICENSE.txt` | 폰트 출처 및 라이선스 |
 | `DATA/` | 패치 데이터 |
@@ -136,6 +136,7 @@ SWTOR에서는 여러 NPC의 대사나 플레이어의 대화 선택지가 **하
 - 인물명과 아이템명 등 **5,165행**의 표기를 프로젝트 기준에 맞춰 통일했습니다.
 - 보류했던 게임 내 문구 **2,464행**을 정리했습니다.
 - 새 번역에 필요한 한글 글리프 **7종**을 모든 폰트에 추가했습니다.
+- 선택 폰트에 **7번 은하 07 미래**를 추가했습니다. 기본 폰트는 **1번**입니다.
 - 게임 업데이트 후 기본 설치가 되지 않을 때 쓸 수 있는 **업데이트 호환 설치**를 시험 기능으로 추가했습니다.
 
 여러 항목에 걸쳐 수정한 문구를 한 번씩만 세면 v0.7c에서 달라진 문구는 총 **63,268행**입니다.
