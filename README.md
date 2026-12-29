@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/download/v1.0/SWTOR_Korean_Patch_v1.0.zip">한국어 패치 다운로드 · v1.0</a></strong> (ZIP, 96.54 MiB)
+  <strong><a href="https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/download/v1.1/SWTOR_Korean_Patch_v1.1.zip">한국어 패치 다운로드 · v1.1</a></strong> (ZIP, 96.55 MiB)
 </p>
 
 <p align="center">
@@ -58,10 +58,10 @@
 
 | 설치 방식 | 복원 파일 | 자동 백업 폴더 |
 | --- | --- | --- |
-| 기본 설치 또는 번역만 설치 | `RESTORE.bat` | `_SWTOR_KO_10_27615155_PREVIOUS` |
-| 업데이트 호환 설치 | `UPDATE_RESTORE.bat` | `_SWTOR_KO_ADAPTIVE_10` |
+| 기본 설치 또는 번역만 설치 | `RESTORE.bat` | `_SWTOR_KO_11_27615155_PREVIOUS` |
+| 업데이트 호환 설치 | `UPDATE_RESTORE.bat` | `_SWTOR_KO_ADAPTIVE_11` |
 
-해당 게임 버전에서 이 방식으로 처음 설치하기 직전 상태로 돌아갑니다. 예를 들어 v0.7c 위에 v1.0을 기본 설치했다면 복원 후 v0.7c로 돌아갑니다.
+해당 게임 버전에서 이 방식으로 처음 설치하기 직전 상태로 돌아갑니다. 예를 들어 v1.0 위에 v1.1을 기본 설치했다면 복원 후 v1.0으로 돌아갑니다.
 
 설치나 복원에 문제가 생기면 `사용법.txt`를 확인하세요. 기본 설치용 `CHECK.bat`을 실행하면 게임 파일을 변경하지 않고 패치 폴더에 진단 결과를 TXT 파일로 저장합니다.
 
@@ -105,7 +105,7 @@ Steam에서 현재 제공하는 영어 원본으로 돌아갑니다. 게임 설�
 
 본 패치는 **STAR WARS™: The Old Republic™의 비공식 한국어 AI 번역 패치**로, 상업적 목적 없이 제작·배포하는 팬 프로젝트입니다.
 
-v1.0 기준으로 게임 내 문자열 **753,661개**에 한국어 번역을 적용했습니다. AI 번역과 검수를 병행했지만, 분량이 방대해 다음과 같은 문제가 남아 있을 수 있습니다.
+v1.1 기준으로 게임 내 문자열 **753,661개**에 한국어 번역을 적용했습니다. AI 번역과 검수를 병행했지만, 분량이 방대해 다음과 같은 문제가 남아 있을 수 있습니다.
 
 - 오역이나 의역으로 원문의 의미나 뉘앙스가 달라진 부분
 - 표현이 어색하거나 해당 장면의 문맥에 맞지 않는 번역
@@ -129,6 +129,10 @@ SWTOR에서는 여러 NPC의 대사나 플레이어의 대화 선택지가 **하
 이런 경우에는 가능한 범위에서 프랑스어·독일어처럼 상대에 따라 말투를 구분하는 언어의 현지화 사례를 참고했습니다. 여러 장면에 두루 어울리는 **중립적인 표현**을 우선 사용했지만, 일부 장면에서는 여전히 인물 간의 관계나 상황에 맞지 않는 존댓말이나 반말이 나올 수 있습니다.
 
 ## 패치버전 및 업데이트
+
+**12.30 · v1.1**　·　[릴리스 안내](https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/tag/v1.1)
+
+- 대사 **532행**의 번역을 수정했습니다.
 
 **12.24 · v1.0**　·　[릴리스 안내](https://github.com/qkaQKdqka/SWTOR-Korean-Patch/releases/tag/v1.0)
 
